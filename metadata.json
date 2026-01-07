@@ -1,0 +1,8 @@
+{
+  "name": "AgriConnect: Smart Farmer Marketplace",
+  "description": "A direct farmer-to-consumer e-commerce platform featuring multilingual support, reward programs, and UPI-integrated payments to empower rural agriculture.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
